@@ -307,7 +307,7 @@ namespace DailyPay.SDK.DotNet8
         /// </summary>
         public class SDKBuilder
         {
-            private SDKConfig _sdkConfig = new SDKConfig(client: new SpeakeasyHttpClient());
+            private SDKConfig _sdkConfig = new SDKConfig(client: null, createDefaultClient: false);
 
             public SDKBuilder() { }
 
@@ -395,6 +395,7 @@ namespace DailyPay.SDK.DotNet8
             /// </summary>
             public SDK Build()
             {
+              _sdkConfig.Client ??= new SpeakeasyHttpClient();
               return new SDK(_sdkConfig);
             }
 

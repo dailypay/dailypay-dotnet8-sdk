@@ -42,9 +42,13 @@ namespace DailyPay.SDK.DotNet8
         /// <summary>
         /// Initializes a new instance of the SDKConfig struct with default values.
         /// </summary>
-        public SDKConfig(ISpeakeasyHttpClient? client = null)
+        public SDKConfig(ISpeakeasyHttpClient? client = null) : this(client, createDefaultClient: true)
         {
-            Client = client ?? new SpeakeasyHttpClient();
+        }
+
+        internal SDKConfig(ISpeakeasyHttpClient? client, bool createDefaultClient)
+        {
+            Client = client ?? (createDefaultClient ? new SpeakeasyHttpClient() : null!);
             ServerUrl = "";
             ServerIndex = 0;
             ServerVariables = new List<Dictionary<string, string>>()
@@ -55,7 +59,7 @@ namespace DailyPay.SDK.DotNet8
                 },
             };
             Version = null;
-            UserAgent = "speakeasy-sdk/csharp 0.12.6 2.954.8 3.0.0-beta.128 DailyPay.SDK.DotNet8";
+            UserAgent = "speakeasy-sdk/csharp 0.12.7 2.973.1 3.0.0-beta.136 DailyPay.SDK.DotNet8";
             SecuritySource = null;
             Hooks = new SDKHooks();
             RetryConfig = null;
