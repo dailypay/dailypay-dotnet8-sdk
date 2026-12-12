@@ -53,5 +53,13 @@ namespace DailyPay.SDK.DotNet8.Models.Requests
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]
         [SpeakeasyMetadata("queryParam:style=form,explode=true,name=filter")]
         public string? FilterBy { get; set; }
+
+        /// <summary>
+        /// A comma-separated list of related resources to add to the response.<br/>
+        /// <br/>
+        /// The supported value is `earnings_balance_accounts`, which adds the earnings balance account of each job's person to `included`. A person with no earnings balance account is left out. Other values are ignored.
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:style=form,explode=true,name=include")]
+        public string? Include { get; set; }
     }
 }
