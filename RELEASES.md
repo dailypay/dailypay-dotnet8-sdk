@@ -559,3 +559,13 @@ Based on:
 - [csharp v0.12.6] .
 ### Releases
 - [NuGet v0.12.6] https://www.nuget.org/packages/DailyPay.SDK.DotNet8/0.12.6 - .
+
+## 2026-12-19 00:18:58
+### Changes
+Based on:
+- OpenAPI Doc  
+- Speakeasy CLI 1.814.7 (2.973.8) https://github.com/speakeasy-api/speakeasy
+### Generated
+- [csharp v0.12.7] .
+### Releases
+- [NuGet v0.12.7] https://www.nuget.org/packages/DailyPay.SDK.DotNet8/0.12.7 - .

@@ -40,6 +40,7 @@ var sdk = new SDK(
 
 ReadJobRequest req = new ReadJobRequest() {
     JobId = "aa860051-c411-4709-9685-c1b716df611b",
+    Include = "earnings_balance_accounts",
 };
 
 var res = await sdk.Jobs.ReadAsync(req);
@@ -197,6 +198,7 @@ ListJobsRequest req = new ListJobsRequest() {
     FilterExternalIdentifiersGroup = "12345",
     FilterPersonId = "aa860051-c411-4709-9685-c1b716df611b",
     FilterOrganizationId = "f0b30634-108c-439c-a8c1-c6a91197f022",
+    Include = "earnings_balance_accounts",
 };
 
 var res = await sdk.Jobs.ListAsync(req);
