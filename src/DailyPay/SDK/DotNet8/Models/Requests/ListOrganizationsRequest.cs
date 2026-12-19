@@ -23,5 +23,17 @@ namespace DailyPay.SDK.DotNet8.Models.Requests
         [Obsolete("This field will be removed in a future release, please migrate away from it as soon as possible")]
         [SpeakeasyMetadata("queryParam:style=form,explode=true,name=filter")]
         public string? FilterBy { get; set; }
+
+        /// <summary>
+        /// Limit the results to organizations whose name matches, ignoring case. Separate several values with commas to match any of them. A name that itself contains a comma can only be matched with %. A value ending with % matches names that start with the rest, one starting with % matches names that end with it, and one wrapped in % (such as %acme%) matches names that contain it. Send % URL-encoded as %25.
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:style=form,explode=true,name=filter[name]")]
+        public string? FilterName { get; set; }
+
+        /// <summary>
+        /// Limit the results to organizations whose name contains text close to the value, ignoring case and punctuation. One edit (a character added, dropped or changed) is tolerated for every four letters or digits of the value. The value can be at most 100 characters long, spaces and punctuation included.
+        /// </summary>
+        [SpeakeasyMetadata("queryParam:style=form,explode=true,name=filter[name][fuzzy]")]
+        public string? FilterNameFuzzy { get; set; }
     }
 }
