@@ -13,7 +13,8 @@ var value = ErrorUnauthorizedErrorCode.InvalidToken;
 
 ## Values
 
-| Name           | Value          |
-| -------------- | -------------- |
-| `InvalidToken` | INVALID_TOKEN  |
-| `Unauthorized` | UNAUTHORIZED   |
+| Name                      | Value                     |
+| ------------------------- | ------------------------- |
+| `InvalidToken`            | INVALID_TOKEN             |
+| `Unauthorized`            | UNAUTHORIZED              |
+| `UnauthorizedFilterQuery` | UNAUTHORIZED_FILTER_QUERY |
