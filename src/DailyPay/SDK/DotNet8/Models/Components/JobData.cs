@@ -12,6 +12,7 @@ namespace DailyPay.SDK.DotNet8.Models.Components
     using DailyPay.SDK.DotNet8.Models.Components;
     using DailyPay.SDK.DotNet8.Utils;
     using Newtonsoft.Json;
+    using System.Collections.Generic;
 
     /// <summary>
     /// Returns the job object.
@@ -23,5 +24,8 @@ namespace DailyPay.SDK.DotNet8.Models.Components
         /// </summary>
         [JsonProperty("data")]
         public JobResource Data { get; set; } = default!;
+
+        [JsonProperty("included")]
+        public List<AccountResource>? Included { get; set; }
     }
 }
