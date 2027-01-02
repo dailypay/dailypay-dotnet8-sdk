@@ -21,5 +21,8 @@ namespace DailyPay.SDK.DotNet8.Models.Components
     {
         [JsonProperty("data")]
         public List<JobResource> Data { get; set; } = default!;
+
+        [JsonProperty("included")]
+        public List<AccountResource>? Included { get; set; }
     }
 }

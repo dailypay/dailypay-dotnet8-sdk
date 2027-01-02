@@ -91,7 +91,10 @@ var sdk = new SDK(
     }
 );
 
-ListOrganizationsRequest req = new ListOrganizationsRequest() {};
+ListOrganizationsRequest req = new ListOrganizationsRequest() {
+    FilterName = "DailyPay",
+    FilterNameFuzzy = "dailpay",
+};
 
 var res = await sdk.Organizations.ListAsync(req);
 
