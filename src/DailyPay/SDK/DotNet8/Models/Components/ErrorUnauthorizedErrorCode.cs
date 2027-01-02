@@ -22,6 +22,8 @@ namespace DailyPay.SDK.DotNet8.Models.Components
         InvalidToken,
         [JsonProperty("UNAUTHORIZED")]
         Unauthorized,
+        [JsonProperty("UNAUTHORIZED_FILTER_QUERY")]
+        UnauthorizedFilterQuery,
     }
 
     public static class ErrorUnauthorizedErrorCodeExtension
